@@ -39,7 +39,7 @@ NLP-Phase04Project/
 │   └── judge-1377884607_tweet_product_company.csv
 │
 ├── index.ipynb
-├── presentation.pdf
+├── presentation.pptx.pdf
 ├── README.md
 └── .gitignore
 ```
