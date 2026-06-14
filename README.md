@@ -32,6 +32,7 @@ Apple and Google products.
 ---
 
 ## Project Structure
+```
 NLP-Phase04Project/
 │
 ├── data/
@@ -41,6 +42,7 @@ NLP-Phase04Project/
 ├── presentation.pdf
 ├── README.md
 └── .gitignore
+```
 ---
 
 ## How To Run
