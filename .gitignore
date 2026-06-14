@@ -1,0 +1,10 @@
+# Data files
+*.csv
+
+.ipynb_checkpoints/
+
+__pycache__/
+*.pyc
+
+.env
+venv/
